@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | TRACE Armenia</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body class="page-home">
+
+    <!-- HEADER -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-pin">♧</span>
+            <span>TRACE Armenia</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="#regions">Explore</a>
+            <a href="#destinations">Saved</a>
+            <a href="#travel-tips">Announcements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-icons">
+            <a href="#search" aria-label="Search">⌕</a>
+            <a href="#announcements" aria-label="Notifications">♧</a>
+            <a href="login.html" class="profile-icon" aria-label="Profile">♙</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Discover Armenia</h1>
+                <p>Find your next place to explore.</p>
+
+                <form class="search-box" id="search">
+                    <span class="search-icon">⌕</span>
+                    <input type="search" placeholder="Search destinations..." aria-label="Search destinations">
+                </form>
+            </div>
+        </section>
+
+        <!-- REGIONS -->
+        <section class="content-section regions-section" id="regions">
+            <div class="section-heading">
+                <h2>Explore by region</h2>
+                <a href="#destinations">See all</a>
+            </div>
+
+            <div class="region-filters">
+                <a href="#destinations" class="selected">All</a>
+                <a href="#destinations">Aragatsotn</a>
+                <a href="#destinations">Ararat</a>
+                <a href="#destinations">Armavir</a>
+                <a href="#destinations">Gegharkunik</a>
+                <a href="#destinations">Kotayk</a>
+                <a href="#destinations">Lori</a>
+                <a href="#destinations">Shirak</a>
+                <a href="#destinations">Syunik</a>
+                <a href="#destinations">Tavush</a>
+                <a href="#destinations">Vayots Dzor</a>
+                <a href="#destinations">Yerevan</a>
+            </div>
+
+            <div class="region-grid">
+                <a href="#destinations" class="region-card">Aragatsotn</a>
+                <a href="#destinations" class="region-card">Ararat</a>
+                <a href="#destinations" class="region-card">Armavir</a>
+                <a href="#destinations" class="region-card">Gegharkunik</a>
+                <a href="#destinations" class="region-card">Kotayk</a>
+            </div>
+        </section>
+
+        <!-- MOST VISITED DESTINATIONS -->
+        <section class="content-section" id="destinations">
+            <div class="section-heading">
+                <h2>Most Visited Destinations</h2>
+                <a href="#more-destinations">See all</a>
+            </div>
+
+            <div class="destination-grid">
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="lake_sevan.jpg" alt="Lake Sevan and Sevanavank">
+                    </a>
+                    <div class="destination-info">
+                        <button class="save-button" aria-label="Save Lake Sevan">♧</button>
+                        <h3>Lake Sevan</h3>
+                        <p>Gegharkunik</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="garni.jpg" alt="Garni Temple">
+                    </a>
+                    <div class="destination-info">
+                        <button class="save-button" aria-label="Save Garni Temple">♧</button>
+                        <h3>Garni Temple</h3>
+                        <p>Kotayk</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="tatev.jpg" alt="Tatev Monastery">
+                    </a>
+                    <div class="destination-info">
+                        <button class="save-button" aria-label="Save Tatev Monastery">♧</button>
+                        <h3>Tatev Monastery</h3>
+                        <p>Syunik</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="dilijan.jpg" alt="Dilijan forest">
+                    </a>
+                    <div class="destination-info">
+                        <button class="save-button" aria-label="Save Dilijan">♧</button>
+                        <h3>Dilijan</h3>
+                        <p>Tavush</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- MORE DESTINATIONS -->
+        <section class="content-section more-section" id="more-destinations">
+            <div class="section-heading">
+                <h2>More places to discover</h2>
+                <a href="#contact">Plan your visit</a>
+            </div>
+
+            <div class="destination-grid">
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="khor_virap.jpg" alt="Khor Virap monastery">
+                    </a>
+                    <div class="destination-info">
+                        <h3>Khor Virap</h3>
+                        <p>Ararat</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="noravank.jpg" alt="Noravank monastery">
+                    </a>
+                    <div class="destination-info">
+                        <h3>Noravank</h3>
+                        <p>Vayots Dzor</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="geghard.jpg" alt="Geghard monastery">
+                    </a>
+                    <div class="destination-info">
+                        <h3>Geghard Monastery</h3>
+                        <p>Kotayk</p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <a href="destination_details.html">
+                        <img src="amberd.jpg" alt="Amberd fortress">
+                    </a>
+                    <div class="destination-info">
+                        <h3>Amberd Fortress</h3>
+                        <p>Aragatsotn</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCES -->
+        <section class="content-section experiences-section">
+            <div class="section-heading">
+                <h2>Explore Armenia your way</h2>
+            </div>
+
+            <div class="experience-grid">
+                <article class="experience-card">
+                    <div class="experience-symbol">⌂</div>
+                    <h3>History & Culture</h3>
+                    <p>Discover ancient monasteries, historic landmarks and the stories behind them.</p>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-symbol">♧</div>
+                    <h3>Nature & Adventure</h3>
+                    <p>Explore mountain trails, peaceful forests, lakes and breathtaking landscapes.</p>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-symbol">◇</div>
+                    <h3>Local Experiences</h3>
+                    <p>Get closer to Armenian traditions, local food and welcoming communities.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- TRAVEL TIPS / ANNOUNCEMENTS -->
+        <section class="content-section tips-section" id="travel-tips">
+            <div class="section-heading">
+                <h2>Travel inspiration</h2>
+                <a href="#contact">Learn more</a>
+            </div>
+
+            <div class="tips-panel" id="announcements">
+                <div>
+                    <span class="eyebrow">YOUR NEXT ADVENTURE</span>
+                    <h2>Every road leads to a new story.</h2>
+                    <p>Start exploring Armenia's remarkable places and create memories along the way.</p>
+                </div>
+                <a href="#destinations" class="primary-link">Explore destinations</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- SEPARATE CONTACT SECTION AT THE BOTTOM -->
+    <section class="contact-section" id="contact">
+        <div class="contact-inner">
+            <div class="contact-intro">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <h2>Let's stay in touch.</h2>
+                <p>Have a question or need help planning your next visit? Contact the TRACE Armenia team.</p>
+            </div>
+
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:info@tracearmenia.com">info@tracearmenia.com</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Phone</span>
+                    <a href="tel:+37400000000">+374 00 000 000</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Location</span>
+                    <span>Yerevan, Armenia</span>
+                </div>
+            </div>
+
+            <a href="mailto:info@tracearmenia.com" class="contact-button">Contact us</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 TRACE Armenia. Discover. Explore. Remember.</p>
+        <a href="index.html">Back to top ↑</a>
+    </footer>
+
+</body>
+</html>

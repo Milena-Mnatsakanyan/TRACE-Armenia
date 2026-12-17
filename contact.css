@@ -1,0 +1,17 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--green:#174f3b;--green2:#236b50;--ink:#17231d;--muted:#718078;--line:#e5ebe7;--bg:#f7f9f7;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{max-width:1120px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:21px;font-weight:800;letter-spacing:.5px;color:var(--green);text-decoration:none}
+nav{display:flex;gap:26px;flex-wrap:wrap}nav a{font-size:14px;color:#536159;text-decoration:none;font-weight:600}nav a:hover,nav a.active{color:var(--green)}
+main{max-width:1000px;margin:58px auto;padding:0 24px 70px}
+.eyebrow{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:var(--green2);font-weight:800}
+h1{font-size:38px;line-height:1.15;margin:12px 0 12px;letter-spacing:-1px}
+.lead{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 32px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 8px 28px rgba(20,50,35,.04)}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:#87928b;font-size:13px}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}nav{gap:14px}main{margin:38px auto}h1{font-size:31px}.panel{padding:22px}}
+
+form{display:grid;gap:20px}label{display:grid;gap:9px;font-size:13px;font-weight:700;color:#34443a}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}input,textarea{width:100%;border:1px solid #dce5df;border-radius:9px;padding:14px;font:inherit;font-size:14px;background:#fcfdfc;outline:none}input:focus,textarea:focus{border-color:var(--green2)}textarea{resize:vertical}button{justify-self:start;background:var(--green);color:#fff;border:0;border-radius:9px;padding:14px 24px;font-weight:700;cursor:pointer}button:hover{background:var(--green2)}@media(max-width:600px){.fields{grid-template-columns:1fr}}

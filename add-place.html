@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE Armenia — Add Place</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-name"><span class="pin-icon">♧</span> TRACE Armenia</div>
+      <p>Admin panel</p>
+    </div>
+
+    <nav class="side-nav" aria-label="Admin navigation">
+      <a href="#"><span class="nav-icon">♙</span>Users</a>
+      <a href="#" class="active"><span class="nav-icon">♧</span>Places</a>
+      <a href="#"><span class="nav-icon">▱</span>Place Types</a>
+      <a href="#"><span class="nav-icon">⚑</span>Announcements</a>
+      <a href="#"><span class="nav-icon">✉</span>Messages</a>
+    </nav>
+
+    <a class="logout" href="#"><span>⇥</span>Log out</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topline">
+      <a class="back-link" href="#"><span>←</span> Back to Places</a>
+      <div class="actions">
+        <button class="btn btn-light" type="button">Cancel</button>
+        <button class="btn btn-light" type="button">Save draft</button>
+        <button class="btn btn-primary" type="submit" form="place-form">Publish</button>
+      </div>
+    </div>
+
+    <h1>Add place</h1>
+    <div class="rule"></div>
+
+    <form id="place-form">
+      <section class="form-section">
+        <h2>Basic information</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="place-name">Place name <span class="required">*</span></label>
+            <input id="place-name" name="place-name" type="text" value="Garni Temple" required>
+          </div>
+
+          <div class="field">
+            <label for="region">Region <span class="required">*</span></label>
+            <select id="region" name="region" required>
+              <option selected>Kotayk</option>
+              <option>Aragatsotn</option>
+              <option>Ararat</option>
+              <option>Armavir</option>
+              <option>Gegharkunik</option>
+              <option>Lori</option>
+              <option>Shirak</option>
+              <option>Syunik</option>
+              <option>Tavush</option>
+              <option>Vayots Dzor</option>
+              <option>Yerevan</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="place-type">Place type <span class="required">*</span></label>
+            <select id="place-type" name="place-type" required>
+              <option selected>Temple</option>
+              <option>Museum</option>
+              <option>Monastery</option>
+              <option>Lake</option>
+              <option>Hiking trail</option>
+              <option>Natural landmark</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="category">Category</label>
+            <input id="category" class="readonly" type="text" value="Relax &amp; Discover" readonly>
+            <small>Read-only · Derived from the selected place type.</small>
+          </div>
+
+          <div class="field field-full">
+            <label for="description">Description <span class="required">*</span></label>
+            <textarea id="description" name="description" rows="3" required>A classical temple overlooking the Azat River gorge, near the village of Garni.</textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Location and visiting information</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="address">Address or location description</label>
+            <input id="address" name="address" type="text" value="Garni village, Kotayk region">
+          </div>
+
+          <div class="field">
+            <label for="map-link">Map link</label>
+            <input id="map-link" name="map-link" type="url" placeholder="Paste a map URL">
+          </div>
+
+          <div class="field">
+            <label for="hours">Opening hours (optional)</label>
+            <input id="hours" name="hours" type="text" placeholder="e.g. Mon–Sun, 09:00–18:00">
+          </div>
+
+          <div class="field">
+            <label for="access">Access information (optional)</label>
+            <textarea id="access" name="access" rows="3" placeholder="Add access details"></textarea>
+            <small>Include seasonal access or visitor instructions.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section fee-section">
+        <h2>Fee</h2>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fee-status">Fee status</label>
+            <select id="fee-status" name="fee-status">
+              <option selected>Select fee status</option>
+              <option>Free</option>
+              <option>Entry fee</option>
+              <option>Participation fee</option>
+              <option>Unavailable</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fee-amount">Fee amount</label>
+            <input id="fee-amount" name="fee-amount" type="number" min="0" placeholder="Enter amount">
+          </div>
+        </div>
+      </section>
+    </form>
+  </main>
+</body>
+</html>

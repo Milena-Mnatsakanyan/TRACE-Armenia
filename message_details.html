@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Details | TRACE Armenia Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page">
+    <aside class="admin-sidebar">
+        <a class="admin-brand" href="#">
+            <span class="brand-pin">♧</span>
+            <span>TRACE Armenia</span>
+        </a>
+        <p class="sidebar-subtitle">Admin panel</p>
+
+        <nav class="admin-nav">
+            <a href="#"><span class="nav-icon">♙</span>Users</a>
+            <a href="#"><span class="nav-icon">♧</span>Places</a>
+            <a href="#"><span class="nav-icon">▱</span>Place Types</a>
+            <a href="announcements.html"><span class="nav-icon">⚑</span>Announcements</a>
+            <a class="active" href="message_details.html"><span class="nav-icon">✉</span>Messages</a>
+        </nav>
+
+        <a class="logout-link" href="#"><span>⇥</span>Log out</a>
+    </aside>
+
+    <main class="admin-main message-main">
+        <a class="back-to-messages" href="#"><span>←</span> Back to Messages</a>
+
+        <div class="message-title-row">
+            <h1>Message details</h1>
+            <span class="new-badge">New</span>
+        </div>
+
+        <section class="panel message-information">
+            <div class="panel-heading">
+                <h2>Message information</h2>
+                <span>Read-only · Sample report</span>
+            </div>
+
+            <div class="message-meta">
+                <div>
+                    <h3>Sender</h3>
+                    <p>Example visitor</p>
+                </div>
+                <div>
+                    <h3>Email</h3>
+                    <p>visitor@example.com</p>
+                </div>
+                <div>
+                    <h3>Received</h3>
+                    <p>3 Nov 2026, 10:30</p>
+                </div>
+                <div>
+                    <h3>Topic</h3>
+                    <p>Report incorrect information</p>
+                </div>
+                <div>
+                    <h3>Related destination</h3>
+                    <p><a href="#">Garni Temple</a></p>
+                </div>
+            </div>
+
+            <div class="message-body">
+                <h3>Message</h3>
+                <blockquote>“The opening hours displayed may be outdated. Could you check and update them?”</blockquote>
+            </div>
+        </section>
+
+        <div class="review-layout">
+            <section class="panel review-panel">
+                <h2>Review</h2>
+
+                <form>
+                    <div class="review-fields">
+                        <label class="form-field">
+                            <span>Status</span>
+                            <select>
+                                <option>New</option>
+                                <option>In progress</option>
+                                <option>Processed</option>
+                            </select>
+                            <small>New / In progress / Processed</small>
+                        </label>
+
+                        <label class="form-field">
+                            <span>Verification result</span>
+                            <select>
+                                <option>Not checked</option>
+                                <option>Confirmed</option>
+                                <option>Not confirmed</option>
+                            </select>
+                            <small>Not checked / Confirmed / Not confirmed</small>
+                        </label>
+                    </div>
+
+                    <label class="form-field notes-field">
+                        <span>Internal notes</span>
+                        <textarea placeholder="Add review notes..."></textarea>
+                        <small>Visible only to admins.</small>
+                    </label>
+
+                    <button class="primary-button save-review" type="button">Save review</button>
+                </form>
+            </section>
+
+            <aside class="panel related-actions">
+                <h2>Related actions</h2>
+                <button type="button">Edit destination</button>
+                <button type="button">Create announcement</button>
+                <button type="button">Mark as processed</button>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRACE Armenia — Places</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <span>TRACE Armenia</span>
+    </div>
+    <p class="admin-label">Admin panel</p>
+    <nav class="nav">
+      <a class="nav-link" href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Users</a>
+      <a class="nav-link active" href="places.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Places</a>
+      <a class="nav-link" href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"/></svg>Place Types</a>
+      <a class="nav-link" href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11v2a2 2 0 0 0 2 2h2l5 5V4l-5 5H5a2 2 0 0 0-2 2ZM16 9a5 5 0 0 1 0 6M18.5 5.5a9 9 0 0 1 0 13"/></svg>Announcements</a>
+      <a class="nav-link" href="messages.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>Messages</a>
+    </nav>
+    <div class="logout"><a href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 17l5-5-5-5M15 12H3M21 3v18"/></svg>Log out</a></div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <h1>Places</h1>
+      <button class="primary-button">Add place</button>
+    </header>
+
+    <div class="search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      <input type="search" placeholder="Search by place name" aria-label="Search by place name">
+    </div>
+
+    <section class="filters" aria-label="Place filters">
+      <div class="filter"><label for="region">Region</label><select id="region"><option>All regions</option><option>Gegharkunik</option><option>Kotayk</option><option>Syunik</option><option>Tavush</option><option>Aragatsotn</option><option>Vayots Dzor</option></select></div>
+      <div class="filter"><label for="type">Type</label><select id="type"><option>All types</option><option>Lake</option><option>Temple</option><option>Monastery</option><option>Adventure</option><option>Fortress</option></select></div>
+      <div class="filter"><label for="status">Status</label><select id="status"><option>All statuses</option><option>Published</option><option>Draft</option><option>Archived</option></select></div>
+      <a class="clear-link" href="places.html">Clear filters</a>
+    </section>
+
+    <p class="count">24 places</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Place name</th><th>Region</th><th>Type</th><th>Fee</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td class="place-name">Lake Sevan</td><td>Gegharkunik</td><td>Lake</td><td>Free entry</td><td><span class="status published">Published</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Garni Temple</td><td>Kotayk</td><td>Temple</td><td>Entry: 1,500 AMD</td><td><span class="status published">Published</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Geghard Monastery</td><td>Kotayk</td><td>Monastery</td><td>Free entry</td><td><span class="status published">Published</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Tatev Monastery</td><td>Syunik</td><td>Monastery</td><td>Free entry</td><td><span class="status published">Published</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Yenokavan Zipline</td><td>Tavush</td><td>Adventure</td><td>Participation: 8,000 AMD</td><td><span class="status published">Published</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Amberd Fortress</td><td>Aragatsotn</td><td>Fortress</td><td>Entry: 1,500 AMD</td><td><span class="status draft">Draft</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Noravank Monastery</td><td>Vayots Dzor</td><td>Monastery</td><td>Price information unavailable</td><td><span class="status draft">Draft</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+          <tr><td class="place-name">Zorats Karer</td><td>Syunik</td><td>Archaeological site</td><td>Free entry</td><td><span class="status archived">Archived</span></td><td><div class="actions"><button class="outline-button">Edit</button><button class="more" aria-label="More actions">···</button></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="pagination">
+      <span>Showing 1–8 of 24 places</span>
+      <div class="pages"><button class="page-text" disabled>‹ &nbsp;Previous</button><button class="page-button current">1</button><button class="page-button">2</button><button class="page-button">3</button><button class="page-text">Next &nbsp;›</button></div>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

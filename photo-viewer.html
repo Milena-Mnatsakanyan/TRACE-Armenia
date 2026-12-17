@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE Armenia — Photo Viewer</title>
+  <link rel="stylesheet" href="photos.css">
+</head>
+<body class="viewer-page">
+  <header class="topbar">
+    <a class="brand" href="#"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>TRACE Armenia</span></a>
+    <nav class="main-nav"><a href="#">Home</a><a href="#">Explore</a><a href="#">Saved</a><a class="current" href="#">Profile</a></nav>
+    <div class="top-actions"><button class="icon-button" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><button class="icon-button" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></button><span class="user-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span></div>
+  </header>
+
+  <div class="page-layout viewer-background">
+    <aside class="sidebar">
+      <section class="profile-card"><div class="profile-avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></svg></div><h2>Milena Mnatsakanyan</h2><p>View and edit your profile</p></section>
+      <section class="stats-card"><div class="stat"><strong>12</strong><span>Visited</span></div><div class="stat"><strong>8</strong><span>Saved</span></div><div class="stat"><strong>4.8</strong><span>Rating</span></div></section>
+      <nav class="side-menu"><a href="#"><span>◷</span><span>My Travel History</span><b>›</b></a><a href="#"><span>♧</span><span>Saved Places</span><b>›</b></a><a class="active" href="#"><span>▣</span><span>Photos</span><b>›</b></a><a href="#"><span>⚙</span><span>Settings</span><b>›</b></a><a href="#"><span>ⓘ</span><span>Help &amp; Support</span><b>›</b></a></nav>
+    </aside>
+    <main class="content background-gallery">
+      <h1>My Photos</h1>
+      <div class="background-thumbs">
+        <img src="assets/preview-1.jpg" alt=""><img src="assets/preview-2.jpg" alt="">
+        <img src="assets/preview-3.jpg" alt=""><img src="assets/preview-4.jpg" alt="">
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="photoModal">
+    <section class="photo-modal" role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <div class="modal-top">
+        <h2>Photo</h2>
+        <button class="close-button" id="closeViewer"><span class="close-x">×</span> Close</button>
+      </div>
+      <img class="main-photo" id="mainPhoto" src="assets/lake-sevan-viewer.jpg" alt="Lake Sevan and Sevanavank monastery">
+      <div class="photo-navigation">
+        <button class="nav-button" id="previousPhoto" aria-label="Previous photo">‹</button>
+        <span id="photoCount">2 of 8</span>
+        <button class="nav-button" id="nextPhoto" aria-label="Next photo">›</button>
+      </div>
+      <div class="photo-details">
+        <div><h3>Lake Sevan</h3><p>14 June 2026</p></div>
+        <button class="delete-link" id="deletePhoto">Delete</button>
+      </div>
+      <p class="helper-text">Close returns to the same album position.<br>Delete opens a reusable confirmation dialog.</p>
+    </section>
+  </div>
+
+  <div class="confirm-backdrop" id="confirmDialog" hidden>
+    <section class="confirm-dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <h2 id="confirmTitle">Delete photo?</h2>
+      <p>This photo will be removed from your album.</p>
+      <div class="confirm-actions"><button class="cancel-button" id="cancelDelete">Cancel</button><button class="confirm-delete" id="confirmDelete">Delete</button></div>
+    </section>
+  </div>
+  <script src="photos.js"></script>
+</body>
+</html>

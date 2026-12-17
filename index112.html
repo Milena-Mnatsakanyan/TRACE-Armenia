@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE Armenia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">⌖ TRACE Armenia</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#saved">Saved</a>
+      <a href="#announcements">Announcements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-icons" aria-label="Notifications and profile">♧　◉</div>
+  </header>
+
+  <main>
+    <!-- CONTACT -->
+    <section class="contact-section page-section" id="contact">
+      <div class="contact-card">
+        <h1>Contact us</h1>
+        <p class="muted intro">Have a question or noticed incorrect information? Let us know.</p>
+        <form>
+          <label for="name">Name <span>*</span></label>
+          <input id="name" type="text" placeholder="Enter your name" required>
+
+          <label for="email">Email <span>*</span></label>
+          <input id="email" type="email" placeholder="Enter your email" required>
+
+          <label for="topic">Topic <span>*</span></label>
+          <select id="topic" required>
+            <option>Report incorrect information</option>
+            <option>General question</option>
+            <option>Technical issue</option>
+            <option>Other</option>
+          </select>
+
+          <label for="destination">Related destination <small>(optional)</small></label>
+          <select id="destination">
+            <option value="">Search destinations</option>
+            <option>Lake Sevan</option>
+            <option>Garni Temple</option>
+            <option>Geghard Monastery</option>
+            <option>Tatev Monastery</option>
+          </select>
+
+          <label for="message">Message <span>*</span></label>
+          <textarea id="message" placeholder="Enter your message" required></textarea>
+
+          <p class="form-note">Reports are reviewed before destination information or announcements are updated.</p>
+          <button type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ANNOUNCEMENTS -->
+    <section class="announcements page-section" id="announcements">
+      <h1>Announcements</h1>
+      <p class="muted intro">Updates to help you plan your visit.</p>
+
+      <article class="announcement-card">
+        <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=500" alt="Historic Armenian temple">
+        <div class="announcement-content">
+          <span class="tag tag-red">Temporary closure</span>
+          <h2>Temporary closure for maintenance</h2>
+          <h3>Garni Temple</h3>
+          <small>Published 2 Nov 2026</small>
+          <p class="valid-date">Valid 5–7 Nov 2026</p>
+          <p>The visitor entrance will be closed while scheduled maintenance is completed. Plan your visit outside these dates.</p>
+          <a href="#">Read more</a>
+        </div>
+      </article>
+
+      <article class="announcement-card">
+        <div class="image-placeholder" role="img" aria-label="Image unavailable"></div>
+        <div class="announcement-content">
+          <span class="tag">Updated hours</span>
+          <h2>Updated visiting hours</h2>
+          <h3>History Museum of Armenia</h3>
+          <small>Published 1 Nov 2026</small>
+          <p class="valid-date">Valid 3–15 Nov 2026</p>
+          <p>During this period, visiting hours will be 11:00–17:00. Please allow time to enter before closing.</p>
+          <a href="#">Read more</a>
+        </div>
+      </article>
+
+      <article class="announcement-card">
+        <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=500" alt="Forest trail">
+        <div class="announcement-content">
+          <span class="tag">Access restriction</span>
+          <h2>Temporary trail access restriction</h2>
+          <h3>Dilijan National Park</h3>
+          <small>Published 31 Oct 2026</small>
+          <p class="valid-date">Valid 2–9 Nov 2026</p>
+          <p>A marked section of the forest trail will be inaccessible during path repairs. Use the signed alternative route.</p>
+          <a href="#">Read more</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- PROFILE / TRAVEL HISTORY -->
+    <section class="profile-section page-section" id="profile">
+      <aside class="sidebar">
+        <div class="profile-card">
+          <div class="avatar">♙</div>
+          <h2>Milena Mnatsakanyan</h2>
+          <p>View and edit your profile</p>
+        </div>
+
+        <div class="stats">
+          <div><strong>0</strong><span>Visited</span></div>
+          <div><strong>0</strong><span>Saved</span></div>
+          <div><strong>–</strong><span>Rating</span></div>
+        </div>
+
+        <div class="menu">
+          <a class="selected" href="#profile">◷ <span>My Travel History</span> <b>›</b></a>
+          <a href="#saved">♧ <span>Saved Places</span> <b>›</b></a>
+          <a href="#photos">▣ <span>Photos</span> <b>›</b></a>
+          <a href="#settings">⚙ <span>Settings</span> <b>›</b></a>
+          <a href="#help">ⓘ <span>Help &amp; Support</span> <b>›</b></a>
+        </div>
+      </aside>
+
+      <div class="history">
+        <h1>My Travel History</h1>
+        <p class="muted">Places you've visited</p>
+        <div class="empty-state">
+          <div class="history-icon">◷</div>
+          <h2>No travel history yet</h2>
+          <a class="primary-button" href="#explore">Explore places</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

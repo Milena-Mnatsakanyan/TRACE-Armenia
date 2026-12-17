@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE Armenia — Saved Places</title>
+  <link rel="stylesheet" href="saved-places.css">
+  <script src="saved-places.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="pin">♧</span> TRACE Armenia</a>
+    <nav class="main-nav">
+      <a href="#">Home</a><a href="#">Explore</a><a class="active" href="#">Saved</a>
+      <a href="#">Announcements</a><a href="#">Contact</a>
+    </nav>
+    <div class="top-actions"><button aria-label="Notifications">♧</button><button class="avatar" aria-label="Profile">♙</button></div>
+  </header>
+
+  <main class="page">
+    <h1>Saved Places</h1>
+    <p class="count"><span id="saved-count">12</span> saved places</p>
+    <section class="places-grid" id="places-grid">
+      <article class="place-card" data-name="Lake Sevan">
+        <div class="photo-wrap"><img src="assets/lake-sevan.jpg" alt="Lake Sevan and Sevanavank"><button class="bookmark saved" aria-label="Remove Lake Sevan from saved places">▮</button></div>
+        <div class="card-info"><h2>Lake Sevan</h2><p>Gegharkunik <span>·</span> Lake</p><div class="card-bottom"><span class="fee">Free entry</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Garni Temple">
+        <div class="photo-wrap"><img src="assets/garni-temple.jpg" alt="Garni Temple"><button class="bookmark saved" aria-label="Remove Garni Temple from saved places">▮</button></div>
+        <div class="card-info"><h2>Garni Temple</h2><p>Kotayk <span>·</span> Temple</p><div class="card-bottom"><span class="fee">Entry: 1,500 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Geghard Monastery">
+        <div class="photo-wrap"><img src="assets/geghard.jpg" alt="Geghard Monastery"><button class="bookmark saved" aria-label="Remove Geghard Monastery from saved places">▮</button></div>
+        <div class="card-info"><h2>Geghard Monastery</h2><p>Kotayk <span>·</span> Monastery</p><div class="card-bottom"><span class="fee">Free entry</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Tatev Monastery">
+        <div class="photo-wrap"><img src="assets/tatev.jpg" alt="Tatev Monastery"><button class="bookmark saved" aria-label="Remove Tatev Monastery from saved places">▮</button></div>
+        <div class="card-info"><h2>Tatev Monastery</h2><p>Syunik <span>·</span> Monastery</p><div class="card-bottom"><span class="fee">Entry: 1,000 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Noravank">
+        <div class="photo-wrap"><img src="assets/noravank.jpg" alt="Noravank Monastery"><button class="bookmark saved" aria-label="Remove Noravank from saved places">▮</button></div>
+        <div class="card-info"><h2>Noravank</h2><p>Vayots Dzor <span>·</span> Monastery</p><div class="card-bottom"><span class="fee">Free entry</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="History Museum of Armenia">
+        <div class="photo-wrap no-photo"><button class="bookmark saved" aria-label="Remove History Museum of Armenia from saved places">▮</button></div>
+        <div class="card-info"><h2>History Museum of Armenia</h2><p>Yerevan <span>·</span> Museum</p><div class="card-bottom"><span class="fee">Entry: 2,000 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Yenokavan Zipline">
+        <div class="photo-wrap no-photo"><button class="bookmark saved" aria-label="Remove Yenokavan Zipline from saved places">▮</button></div>
+        <div class="card-info"><h2>Yenokavan Zipline</h2><p>Tavush <span>·</span> Zipline</p><div class="card-bottom"><span class="fee">Participation: 8,000 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Dilijan National Park Trail">
+        <div class="photo-wrap"><img src="assets/dilijan.jpg" alt="Dilijan National Park trail"><button class="bookmark saved" aria-label="Remove Dilijan National Park Trail from saved places">▮</button></div>
+        <div class="card-info"><h2>Dilijan National Park Trail</h2><p>Tavush <span>·</span> Hike</p><div class="card-bottom"><span class="fee">Participation: 5,000 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Mount Aragats Hike">
+        <div class="photo-wrap no-photo"><button class="bookmark saved" aria-label="Remove Mount Aragats Hike from saved places">▮</button></div>
+        <div class="card-info"><h2>Mount Aragats Hike</h2><p>Aragatsotn <span>·</span> Hike</p><div class="card-bottom"><span class="fee">Participation: 10,000 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Amberd Fortress">
+        <div class="photo-wrap no-photo"><button class="bookmark saved" aria-label="Remove Amberd Fortress from saved places">▮</button></div>
+        <div class="card-info"><h2>Amberd Fortress</h2><p>Aragatsotn <span>·</span> Fortress</p><div class="card-bottom"><span class="fee">Entry: 1,500 AMD</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Zorats Karer">
+        <div class="photo-wrap no-photo"><button class="bookmark saved" aria-label="Remove Zorats Karer from saved places">▮</button></div>
+        <div class="card-info"><h2>Zorats Karer</h2><p>Syunik <span>·</span> Archaeological site</p><div class="card-bottom"><span class="fee">Free entry</span><span class="chevron">›</span></div></div>
+      </article>
+      <article class="place-card" data-name="Khor Virap">
+        <div class="photo-wrap no-photo"><button class="bookmark saved" aria-label="Remove Khor Virap from saved places">▮</button></div>
+        <div class="card-info"><h2>Khor Virap</h2><p>Ararat <span>·</span> Monastery</p><div class="card-bottom"><span class="fee">Free entry</span><span class="chevron">›</span></div></div>
+      </article>
+    </section>
+    <section class="empty-state" id="empty-state" hidden>
+      <div class="empty-icon">▮</div><h2>No saved places yet</h2><a class="explore-btn" href="#">Explore places</a>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"><span id="toast-text">Removed from saved</span><button id="undo-btn">Undo</button></div>
+</body>
+</html>

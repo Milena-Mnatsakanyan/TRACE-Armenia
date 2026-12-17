@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRACE Armenia — Messages</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <span>TRACE Armenia</span>
+    </div>
+    <p class="admin-label">Admin panel</p>
+    <nav class="nav">
+      <a class="nav-link" href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Users</a>
+      <a class="nav-link" href="places.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Places</a>
+      <a class="nav-link" href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"/></svg>Place Types</a>
+      <a class="nav-link" href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11v2a2 2 0 0 0 2 2h2l5 5V4l-5 5H5a2 2 0 0 0-2 2ZM16 9a5 5 0 0 1 0 6M18.5 5.5a9 9 0 0 1 0 13"/></svg>Announcements</a>
+      <a class="nav-link active" href="messages.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>Messages</a>
+    </nav>
+    <div class="logout"><a href="#"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 17l5-5-5-5M15 12H3M21 3v18"/></svg>Log out</a></div>
+  </aside>
+
+  <main class="main message-page">
+    <header class="page-header">
+      <div><h1>Messages</h1><p class="subtitle">Review questions, reports and technical issues.</p></div>
+    </header>
+
+    <div class="search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      <input type="search" placeholder="Search by sender name, email or message text" aria-label="Search messages">
+    </div>
+
+    <section class="filters" aria-label="Message filters">
+      <div class="filter"><label for="status">Status</label><select id="status"><option>All</option><option>New</option><option>In progress</option><option>Processed</option></select></div>
+      <div class="filter"><label for="topic">Topic</label><select id="topic"><option>All</option><option>General question</option><option>Report incorrect information</option><option>Technical issue</option></select></div>
+      <a class="clear-link" href="messages.html">Clear filters</a>
+    </section>
+
+    <p class="count">18 messages</p>
+    <div class="table-wrap">
+      <table class="message-table">
+        <thead><tr><th>Sender</th><th>Topic</th><th>Message preview</th><th>Related<br>destination</th><th>Received</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td><span class="sender-name">Example visitor</span><span class="sender-email">visitor@example.com</span></td><td>Report incorrect<br>information</td><td><div class="preview">“The opening hours displayed may be outda...”</div></td><td>Garni Temple</td><td>3 Nov 2026<span class="received-time">10:30</span></td><td><span class="status new">New</span></td><td><button class="outline-button">View message</button></td></tr>
+          <tr><td><span class="sender-name">Anna Martirosyan</span><span class="sender-email">anna@example.com</span></td><td>General question</td><td><div class="preview">Are guided tours available in English during the win...</div></td><td class="related-dash">—</td><td>3 Nov 2026<span class="received-time">09:15</span></td><td><span class="status new">New</span></td><td><button class="outline-button">View message</button></td></tr>
+          <tr><td><span class="sender-name">David Petrosyan</span><span class="sender-email">david@example.com</span></td><td>Technical issue</td><td><div class="preview">I cannot save a destination to my list aft...</div></td><td class="related-dash">—</td><td>2 Nov 2026<span class="received-time">16:45</span></td><td><span class="status progress">In progress</span></td><td><button class="outline-button">View message</button></td></tr>
+          <tr><td><span class="sender-name">Mariam Sargsyan</span><span class="sender-email">mariam@example.com</span></td><td>Report incorrect<br>information</td><td><div class="preview">The entrance fee listed does not match the curr...</div></td><td>Tatev Monastery</td><td>2 Nov 2026<span class="received-time">14:20</span></td><td><span class="status progress">In progress</span></td><td><button class="outline-button">View message</button></td></tr>
+          <tr><td><span class="sender-name">Arman Grigoryan</span><span class="sender-email">arman@example.com</span></td><td>General question</td><td><div class="preview">How can I suggest a new destination for TRACE A...</div></td><td class="related-dash">—</td><td>1 Nov 2026<span class="received-time">11:05</span></td><td><span class="status processed">Processed</span></td><td><button class="outline-button">View message</button></td></tr>
+          <tr><td><span class="sender-name">Lilit Hakobyan</span><span class="sender-email">lilit@example.com</span></td><td>Technical issue</td><td><div class="preview">The map does not load when I open the Explore...</div></td><td class="related-dash">—</td><td>31 Oct 2026<span class="received-time">17:40</span></td><td><span class="status processed">Processed</span></td><td><button class="outline-button">View message</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="pagination">
+      <span>Showing 1–6 of 18</span>
+      <div class="pages"><button class="page-text" disabled>‹ &nbsp;Previous</button><button class="page-button current">1</button><button class="page-button">2</button><button class="page-button">3</button><button class="page-text">Next &nbsp;›</button></div>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

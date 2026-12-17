@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Visit | TRACE Armenia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="add-visit-page">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">⌖</span>
+            TRACE Armenia
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">Explore</a>
+            <a href="#">Saved</a>
+            <a href="#" class="active">Profile</a>
+        </nav>
+
+        <div class="nav-icons">
+            <span>◯</span>
+            <span>♧</span>
+            <span class="profile-dot">●</span>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="profile-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="profile-card">
+                <div class="avatar">
+                    <span>♙</span>
+                </div>
+
+                <h3>Milena Mnatsakanyan</h3>
+                <p>View and edit your profile</p>
+            </div>
+
+            <div class="stats-card">
+                <div>
+                    <strong>12</strong>
+                    <span>Visited</span>
+                </div>
+
+                <div>
+                    <strong>8</strong>
+                    <span>Saved</span>
+                </div>
+
+                <div>
+                    <strong>4.8</strong>
+                    <span>Rating</span>
+                </div>
+            </div>
+
+            <div class="sidebar-menu">
+                <a href="#" class="menu-item selected">
+                    <span>◷</span>
+                    My Travel History
+                    <b>›</b>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>♧</span>
+                    Saved Places
+                    <b>›</b>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>▧</span>
+                    Photos
+                    <b>›</b>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>⚙</span>
+                    Settings
+                    <b>›</b>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>ⓘ</span>
+                    Help & Support
+                    <b>›</b>
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- FORM CONTENT -->
+        <section class="visit-content">
+
+            <a href="#" class="back-link">← &nbsp; Back</a>
+
+            <div class="page-heading">
+                <h1>Add visit</h1>
+                <p>
+                    Record one dated visit. Been here before?
+                    You can add another visit.
+                </p>
+            </div>
+
+            <form class="visit-form">
+
+                <!-- DESTINATION -->
+                <div class="destination-card">
+                    <img src="tatev.jpg" alt="Tatev Monastery">
+
+                    <div>
+                        <h3>Tatev Monastery</h3>
+                        <span>Syunik</span>
+                    </div>
+                </div>
+
+                <!-- DATE -->
+                <div class="form-group">
+                    <label for="visit-date">
+                        Visit date <span class="required">*</span>
+                    </label>
+
+                    <input
+                        type="date"
+                        id="visit-date"
+                        name="visit-date"
+                        required
+                    >
+
+                    <small>
+                        Required. Choose today or a past date.
+                    </small>
+                </div>
+
+                <!-- RATING -->
+                <div class="form-group">
+                    <label>Your rating <span class="optional">(optional)</span></label>
+
+                    <div class="rating">
+                        <input type="radio" name="rating" id="star5" value="5">
+                        <label for="star5">★</label>
+
+                        <input type="radio" name="rating" id="star4" value="4">
+                        <label for="star4">★</label>
+
+                        <input type="radio" name="rating" id="star3" value="3">
+                        <label for="star3">★</label>
+
+                        <input type="radio" name="rating" id="star2" value="2">
+                        <label for="star2">★</label>
+
+                        <input type="radio" name="rating" id="star1" value="1">
+                        <label for="star1">★</label>
+                    </div>
+                </div>
+
+                <!-- PERSONAL NOTES -->
+                <div class="form-group">
+                    <label for="notes">
+                        Personal notes <span class="optional">(optional)</span>
+                    </label>
+
+                    <textarea
+                        id="notes"
+                        name="notes"
+                        placeholder="What would you like to remember?"
+                    ></textarea>
+                </div>
+
+                <!-- PHOTOS -->
+                <div class="form-group">
+                    <label>Photos <span class="optional">(optional)</span></label>
+
+                    <label for="photo-upload" class="upload-area">
+                        <span class="upload-icon">▧</span>
+                        <strong>Add photos</strong>
+                        <small>Click to choose photos from your device</small>
+                    </label>
+
+                    <input
+                        type="file"
+                        id="photo-upload"
+                        name="photos"
+                        accept="image/*"
+                        multiple
+                        hidden
+                    >
+
+                    <div class="photo-hint">
+                        Photos are saved with this visit only.
+                    </div>
+                </div>
+
+                <!-- PRIVACY -->
+                <div class="privacy-note">
+                    <span>♙</span>
+                    Your rating, notes and photos are private.
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="form-buttons">
+                    <button type="submit" class="save-btn">
+                        Save visit
+                    </button>
+
+                    <button type="reset" class="cancel-btn">
+                        Cancel
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

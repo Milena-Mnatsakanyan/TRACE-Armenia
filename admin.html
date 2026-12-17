@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRACE Armenia – Admin Places</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-admin">
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <strong>TRACE Armenia</strong>
+          <small>Admin panel</small>
+        </div>
+
+        <nav class="side-menu">
+          <a href="#">Users</a>
+          <a href="#" class="active">Places</a>
+          <a href="#">Place Types</a>
+          <a href="#">Announcements</a>
+          <a href="#">Messages</a>
+        </nav>
+      </div>
+
+      <a href="login.html" class="logout">Log out</a>
+    </aside>
+
+    <main class="content">
+
+      <div class="top">
+        <h1>Places</h1>
+        <button class="add-btn">Add place</button>
+      </div>
+
+      <input type="text" class="search" placeholder="Search by place name">
+
+      <div class="filters">
+        <div>
+          <label>Region</label>
+          <select><option>All regions</option></select>
+        </div>
+        <div>
+          <label>Type</label>
+          <select><option>All types</option></select>
+        </div>
+        <div>
+          <label>Status</label>
+          <select><option>All statuses</option></select>
+        </div>
+        <a href="#" class="clear">Clear filters</a>
+      </div>
+
+      <p class="count">24 places</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Place name</th>
+            <th>Region</th>
+            <th>Type</th>
+            <th>Fee</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Lake Sevan</strong></td>
+            <td>Gegharkunik</td>
+            <td>Lake</td>
+            <td>Free entry</td>
+            <td><span class="badge published">Published</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Garni Temple</strong></td>
+            <td>Kotayk</td>
+            <td>Temple</td>
+            <td>Entry: 1,500 AMD</td>
+            <td><span class="badge published">Published</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Geghard Monastery</strong></td>
+            <td>Kotayk</td>
+            <td>Monastery</td>
+            <td>Free entry</td>
+            <td><span class="badge published">Published</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Tatev Monastery</strong></td>
+            <td>Syunik</td>
+            <td>Monastery</td>
+            <td>Free entry</td>
+            <td><span class="badge published">Published</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Yenokavan Zipline</strong></td>
+            <td>Tavush</td>
+            <td>Adventure</td>
+            <td>Participation: 8,000 AMD</td>
+            <td><span class="badge published">Published</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Amberd Fortress</strong></td>
+            <td>Aragatsotn</td>
+            <td>Fortress</td>
+            <td>Entry: 1,500 AMD</td>
+            <td><span class="badge draft">Draft</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Noravank Monastery</strong></td>
+            <td>Vayots Dzor</td>
+            <td>Monastery</td>
+            <td>Price information unavailable</td>
+            <td><span class="badge draft">Draft</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+          <tr>
+            <td><strong>Zorats Karer</strong></td>
+            <td>Syunik</td>
+            <td>Archaeological site</td>
+            <td>Free entry</td>
+            <td><span class="badge archived">Archived</span></td>
+            <td><button class="edit">Edit</button> ⋯</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="footer-row">
+        <small>Showing 1–8 of 24 places</small>
+        <div class="pages">
+          <a href="#">Previous</a>
+          <a href="#" class="page active">1</a>
+          <a href="#" class="page">2</a>
+          <a href="#" class="page">3</a>
+          <a href="#">Next</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

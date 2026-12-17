@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | TRACE Armenia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page split-page">
+  <main class="split-layout">
+    <div class="photo-panel photo-register">
+      <a class="brand-overlay" href="index.html">TRACE Armenia <span>Discover. Explore. Remember.</span></a>
+    </div>
+    <section class="form-side">
+      <form class="auth-card wide-card" action="account_created.html">
+        <h1>Create your account</h1>
+        <p class="subtitle">Join and start exploring Armenia!</p>
+
+        <label for="fullname">Full name</label>
+        <input id="fullname" type="text" placeholder="Enter your full name" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" placeholder="Enter your phone number">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter password" minlength="8" required>
+
+        <label for="confirm">Confirm password</label>
+        <input id="confirm" type="password" placeholder="Confirm password" minlength="8" required>
+
+        <button class="primary-button" type="submit">Create account</button>
+        <p class="form-bottom">Already have an account? <a href="login.html">Log in</a></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

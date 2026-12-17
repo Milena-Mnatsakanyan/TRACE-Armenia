@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements | TRACE Armenia Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page">
+    <aside class="admin-sidebar">
+        <a class="admin-brand" href="#">
+            <span class="brand-pin">♧</span>
+            <span>TRACE Armenia</span>
+        </a>
+        <p class="sidebar-subtitle">Admin panel</p>
+
+        <nav class="admin-nav">
+            <a href="#"><span class="nav-icon">♙</span>Users</a>
+            <a href="#"><span class="nav-icon">♧</span>Places</a>
+            <a href="#"><span class="nav-icon">▱</span>Place Types</a>
+            <a class="active" href="announcements.html"><span class="nav-icon">⚑</span>Announcements</a>
+            <a href="message_details.html"><span class="nav-icon">✉</span>Messages</a>
+        </nav>
+
+        <a class="logout-link" href="#"><span>⇥</span>Log out</a>
+    </aside>
+
+    <main class="admin-main">
+        <div class="page-top">
+            <h1>Announcements</h1>
+            <button class="primary-button" type="button">Add announcement</button>
+        </div>
+
+        <section class="filters" aria-label="Announcement filters">
+            <div class="search-wrap">
+                <span class="search-icon">⌕</span>
+                <input type="search" placeholder="Search by announcement title">
+            </div>
+
+            <div class="filter-row">
+                <label class="filter-field">
+                    <span>Status</span>
+                    <select>
+                        <option>All</option>
+                        <option>Published</option>
+                        <option>Draft</option>
+                        <option>Archived</option>
+                    </select>
+                </label>
+
+                <label class="filter-field">
+                    <span>Type</span>
+                    <select>
+                        <option>All</option>
+                        <option>Updated hours</option>
+                        <option>Temporary closure</option>
+                        <option>Access restriction</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+
+                <button class="clear-filters" type="reset">Clear filters</button>
+            </div>
+        </section>
+
+        <div class="table-heading">18 announcements</div>
+
+        <div class="table-card">
+            <table class="announcement-table">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Related destination</th>
+                        <th>Type</th>
+                        <th>Validity</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="announcement-title">Winter visiting hours</td>
+                        <td>Garni Temple</td>
+                        <td>Updated hours</td>
+                        <td>1 Nov 2026 <span class="date-end">– 28 Feb 2027</span></td>
+                        <td><span class="status published">Published</span></td>
+                        <td class="actions"><button class="edit-button">Edit</button><button class="more-button" aria-label="More actions">•••</button></td>
+                    </tr>
+                    <tr>
+                        <td class="announcement-title">Cable car maintenance closure</td>
+                        <td>Tatev Monastery</td>
+                        <td>Temporary closure</td>
+                        <td>16 Nov 2026 <span class="date-end">– 20 Nov 2026</span></td>
+                        <td><span class="status published">Published</span></td>
+                        <td class="actions"><button class="edit-button">Edit</button><button class="more-button" aria-label="More actions">•••</button></td>
+                    </tr>
+                    <tr>
+                        <td class="announcement-title">Shore path repairs</td>
+                        <td>Lake Sevan</td>
+                        <td>Access restriction</td>
+                        <td>12 Oct 2026 <span class="date-end">– 30 Oct 2026</span></td>
+                        <td><span class="status published">Published</span><span class="status expired">Expired</span></td>
+                        <td class="actions"><button class="edit-button">Edit</button><button class="more-button" aria-label="More actions">•••</button></td>
+                    </tr>
+                    <tr>
+                        <td class="announcement-title">Upper trail access review</td>
+                        <td>Amberd Fortress</td>
+                        <td>Access restriction</td>
+                        <td>15 Nov 2026 <span class="date-end">No end date</span></td>
+                        <td><span class="status draft">Draft</span></td>
+                        <td class="actions"><button class="edit-button">Edit</button><button class="more-button" aria-label="More actions">•••</button></td>
+                    </tr>
+                    <tr>
+                        <td class="announcement-title">Courtyard restoration works</td>
+                        <td>Geghard Monastery</td>
+                        <td>Temporary closure</td>
+                        <td>1 Sep 2026 <span class="date-end">– 30 Sep 2026</span></td>
+                        <td><span class="status archived">Archived</span></td>
+                        <td class="actions"><button class="edit-button">Edit</button><button class="more-button" aria-label="More actions">•••</button></td>
+                    </tr>
+                    <tr>
+                        <td class="announcement-title">Plan ahead for winter travel</td>
+                        <td>General</td>
+                        <td>Other</td>
+                        <td>1 Nov 2026 <span class="date-end">No end date</span></td>
+                        <td><span class="status published">Published</span></td>
+                        <td class="actions"><button class="edit-button">Edit</button><button class="more-button" aria-label="More actions">•••</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="pagination">
+            <span>Showing 1–6 of 18</span>
+            <div class="pagination-controls">
+                <button class="page-direction" disabled>‹ &nbsp; Previous</button>
+                <button class="page-number current">1</button>
+                <button class="page-number">2</button>
+                <button class="page-number">3</button>
+                <button class="page-direction">Next &nbsp; ›</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

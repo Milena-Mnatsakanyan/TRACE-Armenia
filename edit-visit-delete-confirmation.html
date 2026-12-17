@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE Armenia — Add visit</title>
+  <link rel="stylesheet" href="edit-visit.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TRACE Armenia home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <span>TRACE Armenia</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#">Home</a><a href="#">Explore</a><a href="#">Saved</a><a class="active" href="#">Profile</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button search-icon" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-button" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></button>
+      <button class="avatar-small" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.4-4 2.8-6 7-6s6.6 2 7 6"/></svg></button>
+    </div>
+  </header>
+
+  <main class="page-layout">
+    <aside class="sidebar">
+      <section class="profile-card">
+        <div class="avatar-large"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.4-4 2.8-6 7-6s6.6 2 7 6"/></svg></div>
+        <h2>Milena Mnatsakanyan</h2>
+        <p>View and edit your profile</p>
+      </section>
+      <section class="stats-card">
+        <div><strong>12</strong><span>Visited</span></div><i></i>
+        <div><strong>8</strong><span>Saved</span></div><i></i>
+        <div><strong>4.8</strong><span>Rating</span></div>
+      </section>
+      <nav class="profile-menu" aria-label="Profile menu">
+        <a class="selected" href="#"><span class="menu-icon">◷</span>My Travel History<span class="arrow">›</span></a>
+        <a href="#"><span class="menu-icon">♧</span>Saved Places<span class="arrow">›</span></a>
+        <a href="#"><span class="menu-icon">▣</span>Photos<span class="arrow">›</span></a>
+        <a href="#"><span class="menu-icon">⚙</span>Settings<span class="arrow">›</span></a>
+        <a href="#"><span class="menu-icon">ⓘ</span>Help &amp; Support<span class="arrow">›</span></a>
+      </nav>
+    </aside>
+
+    <section class="content">
+      <a class="back-link" href="#"><span>←</span> Back</a>
+      <div class="heading">
+        <h1>Add visit</h1>
+        <p>Record one dated visit. Been here before? You can add another visit.</p>
+      </div>
+
+      <form id="visitForm" class="visit-form">
+        <div class="place-summary">
+          <img src="tatev-cover.jpg" alt="Tatev Monastery">
+          <div><strong>Tatev Monastery</strong><span>Syunik</span></div>
+        </div>
+
+        <div class="field date-field">
+          <label for="visitDate">Visit date <b>*</b></label>
+          <div class="date-wrap">
+            <input id="visitDate" type="text" value="29 / 10 / 2026" aria-describedby="dateHint">
+            <button type="button" class="calendar-button" aria-label="Choose date">▦</button>
+          </div>
+          <small id="dateHint">Required. Choose today or a past date.</small>
+        </div>
+
+        <fieldset class="rating-field">
+          <legend>Your rating <span>(optional)</span></legend>
+          <div class="stars" role="radiogroup" aria-label="Your rating">
+            <button type="button" class="star chosen" data-rating="1" aria-label="1 star">★</button>
+            <button type="button" class="star chosen" data-rating="2" aria-label="2 stars">★</button>
+            <button type="button" class="star chosen" data-rating="3" aria-label="3 stars">★</button>
+            <button type="button" class="star chosen" data-rating="4" aria-label="4 stars">★</button>
+            <button type="button" class="star" data-rating="5" aria-label="5 stars">☆</button>
+          </div>
+        </fieldset>
+
+        <div class="field notes-field">
+          <label for="notes">Personal notes <span>(optional)</span></label>
+          <textarea id="notes" placeholder="What would you like to remember?"></textarea>
+        </div>
+
+        <div class="field photos-field">
+          <label>Photos <span>(optional)</span></label>
+          <label class="upload-area" for="photoInput">
+            <span class="upload-symbol">▧</span> Add photos
+          </label>
+          <input id="photoInput" type="file" accept="image/*" multiple hidden>
+          <div class="photo-list" id="photoList">
+            <div class="photo-thumb"><img src="visit-photo-1.jpg" alt="Visit photo 1"><button type="button" aria-label="Remove photo">×</button></div>
+            <div class="photo-thumb"><img src="visit-photo-2.jpg" alt="Visit photo 2"><button type="button" aria-label="Remove photo">×</button></div>
+            <div class="photo-thumb"><img src="visit-photo-3.jpg" alt="Visit photo 3"><button type="button" aria-label="Remove photo">×</button></div>
+          </div>
+          <p class="helper">Photos are saved with this visit only.</p>
+        </div>
+
+        <p class="privacy-note"><span>♙</span> Your rating, notes and photos are private.</p>
+        <div class="form-actions">
+          <button type="submit" class="button primary">Save changes</button>
+          <button type="button" class="button secondary" id="cancelButton">Cancel</button>
+          <button type="button" class="button danger-soft" id="deleteButton">Delete visit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal-backdrop open" id="deleteModal" aria-hidden="false">
+    <section class="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+      <h2 id="modalTitle">Delete this visit?</h2>
+      <p id="modalDescription">This visit and its photos, rating and notes will be permanently deleted.</p>
+      <div class="modal-actions">
+        <button class="button delete-confirm" id="confirmDelete">Delete</button>
+        <button class="button secondary" id="closeModal">Cancel</button>
+      </div>
+    </section>
+  </div>
+  <script src="edit-visit.js"></script>
+</body>
+</html>
