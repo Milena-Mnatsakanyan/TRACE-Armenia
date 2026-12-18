@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE Armenia — Explore</title>
+  <link rel="stylesheet" href="explore.css">
+  <script src="explore.js" defer></script>
+</head>
+<body>
+  <!-- Header: same markup as saved-places.html. MERGE: move to global style.css later -->
+  <header class="topbar">
+    <a class="brand" href="index1.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> TRACE Armenia</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index1.html">Home</a><a class="active" href="explore.html" aria-current="page">Explore</a><a href="saved-places.html">Saved</a>
+      <a href="announcements.html">Announcements</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="top-actions"><button type="button" aria-label="Notifications">🔔</button><a class="avatar" href="profile.html" aria-label="Profile">👤</a></div>
+  </header>
+
+  <section class="hero"><h1>Explore</h1></section>
+
+  <main class="page">
+    <div class="search" role="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="search" type="search" placeholder="Search destinations" aria-label="Search destinations" autocomplete="off">
+      <button type="button" id="search-clear" class="clear-x" aria-label="Clear search" hidden>✕</button>
+    </div>
+    <div class="pills" id="pills" role="group" aria-label="Category">
+      <button type="button" class="pill active" data-cat="all">All</button>
+      <button type="button" class="pill" data-cat="active">Active Adventures</button>
+      <button type="button" class="pill" data-cat="relax">Relax &amp; Discover</button>
+    </div>
+
+    <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
+    <div class="layout">
+      <aside class="filters" id="filters">
+        <h2>Filters</h2>
+        <label for="f-region">Region</label>
+        <select id="f-region"><option value="">All regions</option></select>
+        <label for="f-type">Destination type</label>
+        <select id="f-type"><option value="">All types</option></select>
+        <fieldset><legend>Price</legend>
+          <label class="radio"><input type="radio" name="price" value="all" checked> All prices</label>
+          <label class="radio"><input type="radio" name="price" value="free"> Free</label>
+          <label class="radio"><input type="radio" name="price" value="paid"> Paid</label>
+        </fieldset>
+        <button type="button" id="clear-all" class="btn-outline">Clear all</button>
+      </aside>
+
+      <section class="results" aria-live="polite">
+        <div class="results-head">
+          <h2 id="count" class="count"></h2>
+          <label class="sort">Sort:
+            <select id="sort" aria-label="Sort">
+              <option value="default">Default</option>
+              <option value="price-asc">Price low to high</option>
+              <option value="price-desc">Price high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="chips" id="chips"></div>
+        <div id="grid" class="grid"></div>
+        <div id="state" class="state" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <button type="button" class="sheet-close" id="sheet-close" aria-label="Close">✕</button>
+      <div class="state-icon round">♡</div>
+      <h2 id="sheet-title"></h2>
+      <p>Keep your favourite destinations in one place.</p>
+      <div class="sheet-actions">
+        <a class="btn-primary" href="login.html">Sign In</a>
+        <a class="btn-outline" href="register%20(1).html">Register</a>
+      </div>
+      <button type="button" class="link" id="sheet-cancel">Cancel</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="alert" hidden><span>⚠</span><div><strong id="toast-title"></strong><br><small>Please try again.</small></div><button type="button" id="toast-retry" class="link">Retry</button></div>
+</body>
+</html>
